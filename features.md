@@ -1,4 +1,4 @@
-# BoimenredGM Features
+# EnhancedFBGM Features
 
 ## 🏈 Draft
 - AI teams trade up and down during the draft
