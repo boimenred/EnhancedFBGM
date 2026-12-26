@@ -93,6 +93,9 @@
 - Player rankings and projections
 
 ## 📊 Stats and history
+- Pass coverage stats for defenders: targets, target rate, catches, yards, and touchdowns allowed, completion percentage, passer rating, yards per target, and yards per coverage snap
+- Real pass coverage stats since 2018 in the EnhancedFBGM roster file
+- QBs throw away from elite cornerbacks
 - Third down, fourth down, red zone, and two-minute team stats
 - Game-winning drives and fourth quarter comebacks
 - Win-loss records for every position
@@ -109,12 +112,15 @@
 - League meetings where owners vote on rule changes, expansion, and relocation
 - Hall of Fame voting, including first-ballot inductions
 - Award odds
+- Award formulas where the MVP also makes All-League
+- Different salary cap for each conference (God Mode)
 - Playoff Scenarios page with clinching scenarios
 - Strength of schedule, RPI, and strength of record
 - Retired players can make a comeback
 
 ## ⚙️ Settings
 - Turn these on or off: press conferences, draft day trades, free agency bidding, league meetings, weather, Hall of Fame voting, and network scorebugs
+- Set a salary cap for each conference (off by default)
 - Choose the offseason progression system
 - Choose which games are saved to rewatch
 - Change the practice squad size and injured reserve minimum
